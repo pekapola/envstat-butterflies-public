@@ -1,0 +1,8 @@
+| Data structure           | Use when                               |
+| ------------------------ | -------------------------------------- |
+| `vector[K]`              | coefficient vectors, parameter vectors |
+| `row_vector[K]`          | rows of predictors                     |
+| `matrix[N,K]`            | design matrices, covariance matrices   |
+| `array[N] real`          | observations, generic collections      |
+| `array[J] vector[K]`     | hierarchical parameters                |
+| `array[...] matrix[...]` | collections of matrices                |
